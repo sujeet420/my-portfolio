@@ -1,0 +1,15 @@
+.site-main {
+  padding-top: 60px; /* Adjust based on header height */
+}
+
+@media (max-width: 768px) {
+  .site-main {
+    padding-top: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-main {
+    padding-top: 40px;
+  }
+}

@@ -1,0 +1,70 @@
+.footer {
+  text-align: center;
+  padding: 60px 0; /* Increased padding */
+  background-color: var(--card);
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.08); /* More prominent shadow */
+  border-top: 1px solid #eee; /* Subtle top border */
+
+  h2 {
+    font-size: 2rem; /* Slightly larger heading */
+    margin-bottom: 20px; /* Increased margin */
+    color: var(--primary);
+  }
+
+  p {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  a {
+    color: var(--secondary);
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .footer-socials {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    a {
+      color: var(--primary);
+      margin: 0 10px;
+      transition: transform 0.3s ease-in-out;
+      &:hover {
+        transform: translateY(-3px);
+        text-decoration: none; /* Remove underline on hover for icons */
+      }
+    }
+  }
+
+  .contact-info {
+    margin-top: 20px;
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0; /* Adjusted padding for smaller screens */
+
+    h2 {
+      font-size: 1.7rem;
+    }
+
+    p {
+      font-size: 0.9rem;
+    }
+  }
+}
